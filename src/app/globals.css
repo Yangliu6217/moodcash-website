@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #fcf8ff;
+    color: #1b1b24;
+    overflow-x: hidden;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  ::selection {
+    background-color: #e3dfff;
+    color: #100069;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 0.5px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+  }
+
+  .glass-card {
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    background: rgba(255, 255, 255, 0.5);
+    border: 0.5px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+  }
+
+  .glass-nav {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    border-radius: 9999px;
+  }
+
+  .aurora-bg {
+    background: radial-gradient(circle at 20% 30%, rgba(196, 192, 255, 0.4) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(103, 93, 249, 0.15) 0%, transparent 50%);
+  }
+
+  .story-thread {
+    background: linear-gradient(
+      180deg,
+      rgba(77, 65, 223, 0.5) 0%,
+      rgba(161, 104, 35, 0.3) 50%,
+      transparent 100%
+    );
+  }
+
+  .aurora-1 {
+    background: radial-gradient(
+      circle at center,
+      rgba(161, 196, 253, 0.25) 0%,
+      transparent 60%
+    );
+  }
+
+  .aurora-2 {
+    background: radial-gradient(
+      circle at center,
+      rgba(255, 154, 158, 0.2) 0%,
+      transparent 60%
+    );
+  }
+
+  .aurora-3 {
+    background: radial-gradient(
+      circle at center,
+      rgba(107, 203, 119, 0.15) 0%,
+      transparent 60%
+    );
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
